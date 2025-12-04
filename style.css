@@ -1,0 +1,25 @@
+.card-container{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    padding: 20px;
+    width: 400px;
+    height: 300px;
+}
+.options{
+    padding: 20px;
+}
+.option{
+    margin: 20px;
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid gray;
+    border-radius: 20px;
+}
+
+#input{
+    width: 260px;
+}
+

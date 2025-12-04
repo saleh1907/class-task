@@ -1,0 +1,129 @@
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ca9999;
+    margin: 0;
+    padding: 0;
+}
+
+
+.navbar {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ff4d4d !important; 
+}
+
+.nav-link {
+    color: #555 !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #ff4d4d !important;
+}
+
+
+.form-control {
+    border-radius: 20px;
+}
+
+.btn-outline-success {
+    border-radius: 20px;
+}
+
+.obsi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;              
+    justify-content: center;  
+    padding: 50px 30px;     
+    background-color: #ffffff; 
+    border-radius: 20px;      
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08); 
+    max-width: 1200px;      
+    margin: 40px auto;   
+}
+
+
+.card {
+    background-color: #cf2424;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    width: 220px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+}
+
+.cardImage img {
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.cardButtons {
+    margin-top: 10px;
+}
+
+.cardButtons button {
+    margin: 5px;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cardButtons button:first-child {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.cardButtons button:first-child:hover {
+    background-color: #218838;
+}
+
+.cardButtons button:last-child {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.cardButtons button:last-child:hover {
+    background-color: #c82333;
+}
+
+
+.card h3 {
+    font-size: 18px;
+    margin: 10px 0 5px 0;
+    color: #333;
+}
+
+.card p {
+    font-size: 14px;
+    color: #777;
+    margin: 0 0 10px 0;
+}
+.card {
+    background-color: #dd7676; 
+    border-radius: 15px;      
+    border: 1px solid #e0e0e0; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    width: 220px;
+    text-align: center;
+    overflow: hidden;
+    padding: 15px; 
+}
+
+
+
+
